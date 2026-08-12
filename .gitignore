@@ -1,0 +1,23 @@
+# Credenciais — nunca versionar
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.env.local
+
+# Playwright / Behave
+.pytest_cache/
+.cache/
+*.log
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
