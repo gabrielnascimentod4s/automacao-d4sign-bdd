@@ -1,5 +1,7 @@
 # Automação D4Sign - BDD com Playwright e Behave
 
+PARA INICIAR OS TESTES, FAÇA UM COFRE COM O NOME "PLAYWRIGHT"
+
 Este projeto contém testes automatizados para a plataforma de assinaturas eletrônicas **D4Sign**. O projeto foi construído utilizando **Python**, **Playwright** (para interação com a web) e **Behave** (para escrita de cenários em linguagem natural - BDD).
 
 ## Estrutura de Funcionalidades Testadas
